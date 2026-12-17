@@ -143,3 +143,12 @@ public class EqualExample {
 
 
 
+
+### java IO
+
+1. 按数据单位划分（最核心）
+ - 字节流：操作字节 byte（8 位）,处理一切文件(视频、图片、音频、压缩包、exe、文本通用)。`InputStream`是所有字节输入流父类，`OutputStream`是所有字节输出流父类
+ - 字符流：操作字符 char（16 位），只用于纯文本文件（txt、java、html等等），自带编码转换（字节↔字符）
+2. 按功能层级划分
+ - 节点流（原始流）：直接对接数据源（文件、数组、字符串），底层读写 `FileInputStream、FileReader、ByteArrayInputStream`
+ - 处理流（包装流 / 缓冲流）：包裹节点流，增强功能（缓冲、转换、对象序列化） `BufferedInputStream、BufferedReader、InputStreamReader`

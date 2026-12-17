@@ -202,6 +202,8 @@ export const SidebarConfig = {
                 '/java/Comparator_vs_Comparable.md',
                 '/java/java_generic.md',
                 '/java/java_annotation.md',
+                '/java/classLoader.md',
+                '/java/tomcat_minit.md',
             ],
         },
         {
